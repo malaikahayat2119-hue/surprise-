@@ -1,0 +1,6 @@
+{
+  "name": "A Little Piece of My Heart",
+  "description": "A romantic, dreamy surprise website filled with heartfelt messages, Polaroid photo memories, a scrapbook of special moments, and an interactive love letter envelope.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
